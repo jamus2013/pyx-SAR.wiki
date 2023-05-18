@@ -1,6 +1,6 @@
 This project seeks to augment the Search and Rescue (SAR) community with integrating low-cost autonomous systems into the incident response system. This is achieved by developing software tools to integrate Pixhawk-based robotic systems into SAR mapping programs.
 
-One commonly used application is [CalTopo](https://caltopo.com/about/) (formerly SARTopo). This tool is currently being leveraged by the [Huntsville Cave Rescue Unit (HCRU)](https://www.hcru.o# ## ### rg/), among other first responders. 
+One commonly used application is [CalTopo](https://caltopo.com/about/) (formerly SARTopo). This tool is currently being leveraged by the [Huntsville Cave Rescue Unit (HCRU)](https://www.hcru.org), among other first responders. 
 
 
 ![](https://training.caltopo.com/user/pages/firstresponse/02.basics/01.sarobj/display01a.png)
