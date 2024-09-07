@@ -7,6 +7,22 @@ One commonly used application is [CalTopo](https://caltopo.com/about/) (formerly
 
 CalTopo is an interactive web, desktop, and mobile application that contains powerful Geographic Information System (GIS) data and an extensive collection of interactive SAR tools. One important feature is its ability to update resources' location in real time using its [Live Tracking](https://training.caltopo.com/all_users/team-accounts/team-tracking) function. This allows both the [Incident Command Post (ICP)](https://www.fema.gov/emergency-managers/nims) and all users to see resource locations and live tracks if active.
 
+## Problem Statement
+Some limitations of CalTopo have been identified as operations in backcountry environments compound layers of difficulty.
+
+### Connectivity/Communication
+Live Tracking is an extremely valuable feature for SAR operations, however it assumes that all agents have an internet connection. The ability of mobile resources to broadcast their location back to the CalTopo IC map is dependent on a reliable LTE network with sufficient bandwidth to send location.
+
+Additionally, mobile UHF/VHF radios have very limited range once ground radios encounter obstruction from terrain and/or signals are attenuated by foliage.
+
+### UAS flight data integration
+Most UAS, whether open-source, commercial, or industrial grade possess robust flight planning tools and command-and-control systems. The protocols and accessibility of flight plans and UAS position information can vary widely and none are natively supported by CalTopo. Realtime overlays of UAS or their flight paths cannot be displayed and UAS operations must be handled manually through direct communication between Remote Pilots and the IC (or airboss, if available).
+
+### Airspace management
+CalTopo currently features an aircraft overlay that pulls aircraft state data from online databases such as [FlightAware](https://www.flightaware.com/). This is supplied by a network of [ADS-B](https://en.m.wikipedia.org/wiki/Automatic_Dependent_Surveillance%E2%80%93Broadcast) receivers, but access to the data again relies entirely on an internet connection.
+
+As mentioned previously, CalTopo does not have a methodology for incorporating UAS air traffic, even from its own team. The FAA currently requires most UAS in national airspace to broadcast their location in a similar manor to ADS-B using a system called [RemoteID](https://www.faa.gov/uas/getting_started/remote_id).
+
 ## Why is it called Pyx-SAR?
 The name Pyx-SAR is a sort of portmanteau, combining a mashup of "Python" (the language I started with) and "Pixhawk" (a ubiquitous open-source flight controller system) plus "SAR", a common acronym for Search and Rescue.
 
@@ -16,6 +32,4 @@ The first phase of this project leverages CalTopo's Live Tracking feature to bro
 ### Concept of Operation - Example Scenario
 A missing person's Last Known Position (LKP) is in an area of steep terrain. The IC creates a [CalTopo map](https://training.caltopo.com/all_users/share/permissions) and denotes the LKP, along with a search area. The IC deploys a hasty search team to investigate the LKP and that team broadcasts their location using Live Tracking. Since communication is spotty across the terrain, a UAV is launched from the ICP and autonomously loiters above the terrain. The UAV then provides broadband internet or UHF radio communication to the search team. IC monitors [air traffic](https://training.caltopo.com/all_users/overlays/overlay-desc#aircraft) and may retask the UAV to move along with the search team until the victim is found. 
 
-## Phase 2
-DJI support?
 
