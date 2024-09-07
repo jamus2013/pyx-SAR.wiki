@@ -23,8 +23,14 @@ CalTopo currently features an aircraft overlay that pulls aircraft state data fr
 
 As mentioned previously, CalTopo does not have a methodology for incorporating UAS air traffic, even from its own team. The FAA currently requires most UAS in national airspace to broadcast their location in a similar manor to ADS-B using a system called [RemoteID](https://www.faa.gov/uas/getting_started/remote_id).
 
-## Why is it called Pyx-SAR?
-The name Pyx-SAR is a sort of portmanteau, combining a mashup of "Python" (the language I started with) and "Pixhawk" (a ubiquitous open-source flight controller system) plus "SAR", a common acronym for Search and Rescue.
+## The Solution
+pyx-SAR seeks to address these limitations by exploring a few different development pathways. Each pathways seeks to develop low-cost solutions to the identified issues. There is a fair amount of overlap which can hopefully be combined to become a versatile "Drone as First Responder" (DFR) model.
+* Connectivity
+> * The G
+
+
+### Why is it called pyx-SAR?
+The name pyx-SAR is a sort of portmanteau, combining a mashup of "Python" (the language I started with) and "Pixhawk" (a ubiquitous open-source flight controller system) plus "SAR", a common acronym for Search and Rescue.
 
 ## Phase 1
 The first phase of this project leverages CalTopo's Live Tracking feature to broadcast the location of small Unmanned Aircraft Systems (sUAS) that operate using [Arducopter](https://ardupilot.org/copter/) and/or [PX4](https://docs.px4.io/main/en/) flight controllers. This will support a variety of custom SAR platforms such as visible/thermal camera UAS, package delivery UAS, radio repeater UAS, and possibly even ground-based vehicles. These remotely operated and/or autonomous systems would appear on CalTopo so the IC can appropriately task robotic assets and ground teams can monitor their location.
