@@ -25,8 +25,16 @@ As mentioned previously, CalTopo does not have a methodology for incorporating U
 
 ## The Solution
 pyx-SAR seeks to address these limitations by exploring a few different development pathways. Each pathways seeks to develop low-cost solutions to the identified issues. There is a fair amount of overlap which can hopefully be combined to become a versatile "Drone as First Responder" (DFR) model.
-* Connectivity
-> * The G
+
+**Connectivity**
+* Determine if UAV's can carry LTE/WiFi extenders capable of providing WAN or LAN connectivity between IC and mobile ground units
+* Determine if UAV's can carry a UHF/VHF repeater capable of propagating voice signals on pre-existing frequency channels
+* Explore the functionality of CalTopo offline maps and LAN connectivity
+
+**UAS Integration
+* Design an open-source platform optimized for modular payloads, autonomous backcountry flight operations, and potentially surveillance
+* Develop software and/or a workflow to integrate existing commercial UAS (e.g. DJI, Autel, etc.) into CalTopo to allow live position and/or flight plan display
+* 
 
 
 ### Why is it called pyx-SAR?
