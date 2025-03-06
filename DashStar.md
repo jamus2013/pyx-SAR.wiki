@@ -25,12 +25,15 @@ The initial iteration of this concept (dubbed DashStar after the EDM hit song) i
 
 Airframe
 - Sonic Modell "Baby AR Wing Pro"
+
 Avionics
 - Holybro Pixhawk 6C Mini
 - uBlox M9N GNSS
+
 C2
 - mR24-30 mLRS 2.4GHz receiver
 - mR24-30-TX transmitter module onboard EdgeTX Taranis QX7
+
 RF Payload
 - Wisblock RAK19003 base board with RAK4631 core (915MHz)
 
