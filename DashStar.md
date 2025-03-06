@@ -20,4 +20,18 @@ The concept for this platform is for an operator to rapidly deploy a man-portabl
 10. Search team members can text subject's location or any other waypoints back to IC
 11. Operator can move UAS to different locations as needed for maintaining connectivity, allowing IC to maintain situational awareness
 
+## Current Configuration
+The initial iteration of this concept (dubbed DashStar after the EDM hit song) is a small flying-wing configuration. The intention was to see how small of a package the system could fit in.
+
+Airframe
+- Sonic Modell "Baby AR Wing Pro"
+Avionics
+- Holybro Pixhawk 6C Mini
+- uBlox M9N GNSS
+C2
+- mR24-30 mLRS 2.4GHz receiver
+- mR24-30-TX transmitter module onboard EdgeTX Taranis QX7
+RF Payload
+- Wisblock RAK19003 base board with RAK4631 core (915MHz)
+
 
